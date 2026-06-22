@@ -1,0 +1,89 @@
+body {
+      max-width: 900px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 10px auto;
+      height: 100vh;
+      background-color: #c7c5c556;
+      background-image: url(download.jpg);
+    }
+
+.font-properties {
+      font-family: cursive, sans-serif;
+      font-size: 1.3rem;
+      font-weight: bolder;
+      font-style: italic      ;
+      margin: 10px;  
+    }
+.container {
+      display: grid;
+      justify-content: end;
+      text-align: end;
+
+}
+.yellow-background{
+    background-color: yellow;
+}
+
+.font-properties {
+     
+      margin: 10px;   
+      font-family: cursive, sans-serif;
+      font-size: 1.3rem;
+      font-weight: bolder;
+      font-style: italic;
+}
+.grey-background {
+    background-color: #dcdcdc;
+}
+
+.font-properties {
+      
+      margin: 10px;   
+      font-family: cursive, sans-serif;
+      font-size: 1.3rem;
+      font-weight: bolder;
+      font-style: italic;
+}
+
+.font-properties {
+      
+      margin: 10px;   
+      font-family: cursive, sans-serif;
+      font-size: 1.3rem;
+      font-weight: bolder;
+      font-style: italic;
+}
+
+.yellow-text {
+      color: orange;
+}
+
+.font-properties {
+      font-size: bold;  
+}
+
+.font-properties {
+      margin: 10px;   
+      font-family: cursive, sans-serif;
+      font-size: 1.3rem;
+      font-weight: bolder;
+      font-style: italic;
+}
+
+.orange-text {
+    color: orange;
+}
+
+.font-properties {
+      margin: 10px;   
+      font-family: cursive, sans-serif;
+      font-size: 1.3rem;
+      font-weight: bolder;
+      font-style: italic; 
+
+}
+.blue-background {
+      background-color: rgb(118, 118, 242);
+}
